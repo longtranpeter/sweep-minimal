@@ -9,6 +9,6 @@ Sweep Minimal is an analog watch face with a sweeping seconds hand, seven color 
 3. Open your Bip Max in Zepp and select **Developer Mode → Scan**.
 4. Scan the QR code and select **Install**.
 
-![Sweep Minimal 1.0.58 installation QR](Sweep-Minimal-Bip-Max-QR.png)
+![Sweep Minimal 1.0.59 installation QR](Sweep-Minimal-Bip-Max-QR.png)
 
-[Download the 1.0.58 preview package](Sweep-Minimal-Bip-Max-1.0.58.zpk)
+[Download the 1.0.59 preview package](Sweep-Minimal-Bip-Max-1.0.59.zpk)
