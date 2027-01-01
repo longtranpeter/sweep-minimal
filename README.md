@@ -2,7 +2,7 @@
 
 Sweep Minimal is an analog watch face with a sweeping seconds hand, seven color palettes, and four editable complications.
 
-Current version: **1.0.64**
+Current versions: **1.0.64** for round watches and Bip Max, **1.0.65** for other square watches
 
 ## Install with Zepp
 
@@ -13,12 +13,20 @@ Current version: **1.0.64**
 
 To update, scan the same QR code again. The codes do not change between versions. The edit page of the face shows the installed version.
 
-| Round watches | Bip Max |
-| --- | --- |
-| ![Round watch installation QR](Sweep-Minimal-Round-QR.png) | ![Bip Max installation QR](Sweep-Minimal-Bip-Max-QR.png) |
-| [Download the package](Sweep-Minimal-Round.zpk) | [Download the package](Sweep-Minimal-Bip-Max-1.0.59.zpk) |
+| Round watches | Bip Max | Other square watches |
+| --- | --- | --- |
+| ![Round watch installation QR](Sweep-Minimal-Round-QR.png) | ![Bip Max installation QR](Sweep-Minimal-Bip-Max-QR.png) | ![Square watch installation QR](Sweep-Minimal-Square-QR.png) |
+| [Download the package](Sweep-Minimal-Round.zpk) | [Download the package](Sweep-Minimal-Bip-Max-1.0.59.zpk) | [Download the package](Sweep-Minimal-Square.zpk) |
 
 The Bip Max file keeps its original name so that the first published QR code still works. It contains the current version.
+
+## Supported square watches
+
+Bip Max has its own QR code. The other square watches share one.
+
+Checked in a simulator: Bip 6, Active 2 (Square), Active, GTS 4, Cheetah (Square), Bip 5 Unity.
+
+Included but not yet tested: Active 2 NFC (Square), Bip 5 Core.
 
 ## Supported round watches
 
