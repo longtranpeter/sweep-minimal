@@ -2,7 +2,7 @@
 
 Sweep Minimal is an analog watch face with a sweeping seconds hand, seven color palettes, and four editable complications.
 
-Current version: **1.0.63**
+Current version: **1.0.64**
 
 ## Install with Zepp
 
