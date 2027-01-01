@@ -2,7 +2,7 @@
 
 Sweep Minimal is an analog watch face with a sweeping seconds hand, seven color palettes, and four editable complications.
 
-Current version: **1.0.66** for all watches
+Current version: **1.0.67** for all watches
 
 ## Install with Zepp
 
@@ -24,7 +24,7 @@ The Bip Max file keeps its original name so that the first published QR code sti
 
 Hold the face, tap **Edit**, then tap the **AOD** button at the bottom to choose a style:
 
-- **Full** (default) shows the date, time and data with the hands.
+- **Top + Bottom** (default) shows the date and time with the hands.
 - **Hands only** shows the hour marks and the two hands.
 
 Hands only is checked in a simulator on Bip Max. It is not yet tested on other watches.
