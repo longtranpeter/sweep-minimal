@@ -2,7 +2,7 @@
 
 Sweep Minimal is an analog watch face with a sweeping seconds hand, seven color palettes, and four editable complications.
 
-Current version: **1.0.61**
+Current version: **1.0.63**
 
 ## Install with Zepp
 
@@ -11,7 +11,7 @@ Current version: **1.0.61**
 3. Open your watch in Zepp and select **Developer Mode → Scan**.
 4. Scan the QR code for your watch and select **Install**.
 
-To update, scan the same QR code again. The codes do not change between versions.
+To update, scan the same QR code again. The codes do not change between versions. The edit page of the face shows the installed version.
 
 | Round watches | Bip Max |
 | --- | --- |
